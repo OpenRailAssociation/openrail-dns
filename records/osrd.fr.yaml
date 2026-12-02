@@ -72,6 +72,9 @@ osrd.fr:
   element:
     - type: CNAME
       content: "matrix.osrd.fr"
+  call.element:
+    - type: CNAME
+      content: "matrix.osrd.fr"
   etherpad:
     - type: CNAME
       content: "matrix.osrd.fr"
