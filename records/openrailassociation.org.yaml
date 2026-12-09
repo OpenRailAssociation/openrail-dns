@@ -66,6 +66,12 @@ openrailassociation.org:
   day: # use cargo site dns for openrail day @ paris
     - type: CNAME
       content: subdomain.cargo.site
+  oscal4rail:
+    - type: CNAME
+      content: "openrailassociation.github.io"
+  landscape:
+    - type: CNAME
+      content: "openrailassociation.github.io"
   # SERVICES
   auth: # Authentik
     - type: CNAME
