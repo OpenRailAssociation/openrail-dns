@@ -99,6 +99,9 @@ openrailassociation.org:
   hpb.share: # Instance for the Nextcloud High Performance Backend
     - type: CNAME
       content: htz-nc-hpb.srv.openrailassociation.org
+  calorga: # Calendar Orga
+    - type: CNAME
+      content: main.uberspace.openrailassociation.org
   # MAILING LISTS
   lists:
     - type: A
