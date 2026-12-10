@@ -1,7 +1,8 @@
 openrailassociation.org:
   .:
     - type: ALIAS
-      content: uberspace1.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
+      ttl: 300
     - type: MX
       content: leo.uberspace.de
       prio: 5
@@ -18,11 +19,16 @@ openrailassociation.org:
       content: ns3.inwx.eu
       ttl: 86400
   # WEBHOSTING
-  uberspace1:
+  main.uberspace:
     - type: A
       content: 95.143.172.56
     - type: AAAA
       content: 2001:1a50:11:0:3854:d4ff:fe62:e0d8
+  sites.uberspace:
+    - type: A
+      content: 185.139.158.51
+    - type: AAAA
+      content: 2a0b:20c0:2000:62:be24:11ff:fed3:4dd8
   # SERVERS
   eio-auth.srv:
     - type: A
@@ -47,19 +53,23 @@ openrailassociation.org:
   # WEBSITES
   www:
     - type: CNAME
-      content: uberspace1.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
+      ttl: 300
   projects:
     - type: CNAME
-      content: uberspace1.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
+      ttl: 300
   hack4rail: # Hack4Rail website, as long as hack4rail.org cannot be used officially
     - type: CNAME
       content: hack4rail.org
   web-preview: # Preview of the website
     - type: CNAME
-      content: uberspace1.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
+      ttl: 300
   link: # Shortlinks
     - type: CNAME
-      content: uberspace1.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
+      ttl: 300
   l: # Shortlinks
     - type: CNAME
       content: link.openrailassociation.org
@@ -87,7 +97,8 @@ openrailassociation.org:
       content: matrix.openrailassociation.org
   chat: # Will redirect to Element using htaccess redirection
     - type: CNAME
-      content: uberspace1.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
+      ttl: 300
   osrd: # OSRD demo website
     - type: CNAME
       content: htz-osrd-demo.srv.openrailassociation.org

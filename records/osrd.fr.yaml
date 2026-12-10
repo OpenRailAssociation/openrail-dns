@@ -68,7 +68,8 @@ osrd.fr:
       content: "openrailassociation.github.io"
   ui:
     - type: CNAME
-      content: "uberspace1.openrailassociation.org"
+      content: "main.uberspace.openrailassociation.org"
+      ttl: 300
   element:
     - type: CNAME
       content: "matrix.osrd.fr"
