@@ -69,7 +69,6 @@ osrd.fr:
   ui:
     - type: CNAME
       content: "sites.uberspace.openrailassociation.org"
-      ttl: 300
   element:
     - type: CNAME
       content: "matrix.osrd.fr"
