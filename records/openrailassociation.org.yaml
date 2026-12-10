@@ -1,7 +1,7 @@
 openrailassociation.org:
   .:
     - type: ALIAS
-      content: sites.uberspace.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
       ttl: 300
     - type: MX
       content: leo.uberspace.de
@@ -53,7 +53,7 @@ openrailassociation.org:
   # WEBSITES
   www:
     - type: CNAME
-      content: sites.uberspace.openrailassociation.org
+      content: main.uberspace.openrailassociation.org
       ttl: 300
   projects:
     - type: CNAME
