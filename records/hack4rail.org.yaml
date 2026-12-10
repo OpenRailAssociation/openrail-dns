@@ -1,7 +1,7 @@
 hack4rail.org:
   .:
     - type: ALIAS
-      content: main.uberspace.openrailassociation.org
+      content: sites.uberspace.openrailassociation.org
       ttl: 300
     - type: NS
       content: ns.inwx.de
@@ -14,7 +14,7 @@ hack4rail.org:
       ttl: 86400
   www:
     - type: CNAME
-      content: main.uberspace.openrailassociation.org
+      content: sites.uberspace.openrailassociation.org
       ttl: 300
   # Mark as disabled email
   _dmarc:
