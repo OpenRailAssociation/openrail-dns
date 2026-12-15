@@ -1,3 +1,4 @@
 # ----
 *                             @openrailassociation/OpenRail-DNS-Records
 /records/osrd.fr.yaml         @openrailassociation/OSRD-Admins
+/records/gtfs.zone.yaml       @openrailassociation/gtfszone
