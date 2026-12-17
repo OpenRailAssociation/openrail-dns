@@ -1,0 +1,9 @@
+gtfs.zone:
+  # Delegated to Cloudflare until the records move here.
+  .:
+    - type: NS
+      content: alaric.ns.cloudflare.com
+      ttl: 86400
+    - type: NS
+      content: zariyah.ns.cloudflare.com
+      ttl: 86400
