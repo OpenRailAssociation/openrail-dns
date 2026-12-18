@@ -28,6 +28,11 @@ openrailassociation.org:
       content: 185.139.158.51
     - type: AAAA
       content: 2a0b:20c0:2000:62:be24:11ff:fed3:4dd8
+  gtfs.uberspace:
+    - type: A
+      content: 185.139.158.62
+    - type: AAAA
+      content: 2a0b:20c0:2000:62:be24:11ff:fe0d:9d92
   # SERVERS
   eio-auth.srv:
     - type: A
