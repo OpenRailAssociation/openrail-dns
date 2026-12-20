@@ -33,6 +33,20 @@ gtfs.zone:
       content: dkim2.uberspace.de
       ttl: 300
 
+  # TLS for the k3s node: cert-manager solves DNS-01 in kcfam.us
+  _acme-challenge:
+    - type: CNAME
+      content: _acme-challenge.gtfs-zone.kcfam.us
+      ttl: 300
+  _acme-challenge.rt:
+    - type: CNAME
+      content: _acme-challenge.rt.gtfs-zone.kcfam.us
+      ttl: 300
+  _acme-challenge.argocd:
+    - type: CNAME
+      content: _acme-challenge.argocd.gtfs-zone.kcfam.us
+      ttl: 300
+
   # WEBSITES on gtfs.uberspace.openrailassociation.org
   www:
     - type: CNAME
