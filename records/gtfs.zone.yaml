@@ -1,5 +1,6 @@
 gtfs.zone:
-  # Delegated to Cloudflare until the records move here.
+  # Still delegated to Cloudflare: these records can be checked with
+  # `dig @ns.inwx.de` before the NS records below switch to INWX.
   .:
     - type: NS
       content: alaric.ns.cloudflare.com
@@ -7,3 +8,123 @@ gtfs.zone:
     - type: NS
       content: zariyah.ns.cloudflare.com
       ttl: 86400
+    - type: ALIAS
+      content: gtfs.uberspace.openrailassociation.org
+      ttl: 300
+    - type: MX
+      content: in-mx.uberspace.de
+      prio: 10
+      ttl: 300
+    - type: TXT
+      content: v=spf1 include:spf.uberspace.de ~all
+      ttl: 300
+    - type: TXT
+      content: uberspace-mail-q9nHTksCiC
+      ttl: 300
+    - type: TXT
+      content: google-site-verification=v51TLE5S8axq3-3sERroQvHRWTbSZwzdtYaD7NpvBcY
+      ttl: 300
+  uberspace1._domainkey:
+    - type: CNAME
+      content: dkim1.uberspace.de
+      ttl: 300
+  uberspace2._domainkey:
+    - type: CNAME
+      content: dkim2.uberspace.de
+      ttl: 300
+
+  # TLS for the k3s node: cert-manager solves DNS-01 in kcfam.us
+  _acme-challenge:
+    - type: CNAME
+      content: _acme-challenge.gtfs-zone.kcfam.us
+      ttl: 300
+  _acme-challenge.rt:
+    - type: CNAME
+      content: _acme-challenge.rt.gtfs-zone.kcfam.us
+      ttl: 300
+  _acme-challenge.argocd:
+    - type: CNAME
+      content: _acme-challenge.argocd.gtfs-zone.kcfam.us
+      ttl: 300
+
+  # WEBSITES on gtfs.uberspace.openrailassociation.org
+  www:
+    - type: CNAME
+      content: gtfs.uberspace.openrailassociation.org
+      ttl: 300
+  edit:
+    - type: CNAME
+      content: gtfs.uberspace.openrailassociation.org
+      ttl: 300
+  cors:
+    - type: CNAME
+      content: gtfs.uberspace.openrailassociation.org
+      ttl: 300
+  accuracy.rt:
+    - type: CNAME
+      content: gtfs.uberspace.openrailassociation.org
+      ttl: 300
+
+  # WEBSITES on GitHub Pages
+  diff:
+    - type: CNAME
+      content: gtfs-zone.github.io
+      ttl: 300
+  viz.rt:
+    - type: CNAME
+      content: gtfs-zone.github.io
+      ttl: 300
+  _github-pages-challenge-gtfs-zone:
+    - type: TXT
+      content: 6f93426007950afde3000862d961da
+      ttl: 300
+  _github-pages-challenge-gtfs-zone.rt:
+    - type: TXT
+      content: 9b8d96dfaeb744f806603de08518d1
+      ttl: 300
+
+  # SERVICES on the gtfs.zone k3s node (home connection)
+  home:
+    - type: A
+      content: 73.4.232.254
+      ttl: 300
+  argocd:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  auth:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  crimes:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  dagster:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  globe:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  id:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  manage.rt:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  rt:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  status:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
+  traccar:
+    - type: CNAME
+      content: home.gtfs.zone
+      ttl: 300
