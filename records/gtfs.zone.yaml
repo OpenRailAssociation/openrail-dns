@@ -66,10 +66,6 @@ gtfs.zone:
       ttl: 300
 
   # WEBSITES on GitHub Pages
-  diff:
-    - type: CNAME
-      content: gtfs-zone.github.io
-      ttl: 300
   viz.rt:
     - type: CNAME
       content: gtfs-zone.github.io
